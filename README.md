@@ -31,7 +31,7 @@ Instead of using a traditional regressor like XGBoost or RandomForest, we’re e
 Even without images, EfficientNet’s architecture gives us a flexible embedding pipeline. We fuse it with tabular data to simulate a hybrid model architecture.
 
 ---
-
+## 🏗️ Model Architecture
 
 - **Backbone:** EfficientNet-B0 (weights not pretrained)
 - **Loss Function:** Mean Squared Error (MSE)
@@ -57,5 +57,4 @@ Or install manually
 pip install torch torchvision pandas scikit-learn tqdm
 ```
 
-## 🏗️ Model Architecture
 
